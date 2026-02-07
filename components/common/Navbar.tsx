@@ -53,7 +53,7 @@ export const Navbar = () => {
         <NavbarBrand as="li" className="gap-3 max-w-fit">
           <NextLink className="flex justify-start items-center gap-1" href="/">
             <Logo />
-            <p className="font-bold text-inherit">YASIN AERO TOUR</p>
+            {/* <p className="font-bold text-inherit">YASIN AERO TOUR</p> */}
           </NextLink>
         </NavbarBrand>
         <div className="max-md:hidden md:flex items-center gap-2 pl-2 border-l-[1px] border-stone-700">
@@ -61,7 +61,7 @@ export const Navbar = () => {
                 <Phone className="text-[32px]"/>
             </div>
             <div className="flex flex-col gap-[2px]">
-                <div className="text-[14px] leading-[20px] font-semibold">+998 90 733 84 70</div>
+                <div className="text-[14px] leading-[20px] font-semibold"> +998-91-535-64-44</div>
                 <div className="text-[12px] leading-[14px]">Soat 9 dan 23:00 gacha, dam olish kunisiz</div>
             </div>
         </div>
@@ -112,7 +112,7 @@ export const Navbar = () => {
                     <Phone className="text-[32px]"/>
                 </div>
                 <div className="flex flex-col gap-[2px]">
-                    <div className="text-[20px] leading-[20px] font-semibold">+998 90 733 84 70</div>
+                    <div className="text-[20px] leading-[20px] font-semibold"> +998-91-535-64-44</div>
                     <div className="text-[14px] leading-[14px]">Soat 9 dan 23:00 gacha, dam olish kunisiz</div>
                 </div>
             </div>

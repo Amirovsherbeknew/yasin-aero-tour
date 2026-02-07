@@ -12,7 +12,7 @@ export const Footer = () => {
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-2">
             <Logo />
-            <p className="font-bold text-inherit">YASIN AERO TOUR</p>
+            {/* <p className="font-bold text-inherit">YASIN AERO TOUR</p> */}
           </div>
           <p className="text-default-500 text-sm">
             {siteConfig.description}
@@ -40,7 +40,7 @@ export const Footer = () => {
           <h3 className="font-semibold text-default-700">Aloqa</h3>
           <div className="flex items-center gap-2 text-default-500 text-sm">
             <Phone size={16} />
-            <span>+998 90 733 84 70</span>
+            <span>+998-91-535-64-44</span>
           </div>
           <div className="flex items-center gap-3 mt-1">
             <Link
